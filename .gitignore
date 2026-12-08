@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.vscode/
+.idea/
+*.blend1
+*.blend@
+.DS_Store
+Thumbs.db

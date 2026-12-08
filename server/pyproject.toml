@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blender-forge-mcp"
+version = "2.0.0"
+description = "MCP server for Blender: transactional execution, checkpoints, camera renders, live API introspection"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2"]
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-asyncio"]
+
+[project.scripts]
+blender-forge-mcp = "blender_forge_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["blender_forge_mcp*"]

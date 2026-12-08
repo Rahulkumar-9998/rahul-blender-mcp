@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "blender_forge_bridge"
+version = "2.0.0"
+name = "Forge Bridge (MCP)"
+tagline = "Local bridge for MCP clients: 100+ commands, safe execution, checkpoints, renders, rigging, export, API introspection"
+maintainer = "Rahul"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Runs a localhost-only TCP server so the MCP server can talk to Blender"
+files = "Writes checkpoints and preview renders to the system temp folder"
